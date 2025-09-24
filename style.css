@@ -1,0 +1,18 @@
+body {
+    background-color: rgb(157, 222, 249);
+}
+
+h2 {
+    color: rgb(17, 17, 230);
+}
+blockquote {
+    border-left: 4px solid blue;
+    padding: 10px;
+    background-color: #6483b0;
+    border-radius: 5px;
+    color: white;
+    font-style: italic;
+}
+h1 {
+    color: rgb(56, 59, 171);
+}
